@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milky Way Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Galaxy in this day</h1> 
+        <h2>Imagens do universo selecionadas pela NASA</h2>
+    </header>
+
+    <main>
+        <div class="controle">
+            <div class="data">Selecione a data:</div>
+            <input type="date" id="data-input" min="1995-06-16" max="">
+            <button id="btn-buscar">Buscar</button>
+        </div>
+
+        <div id="loading" class="hidden">
+            <p>Buscando dados da NASA...</p>
+        </div>
+
+        <div id="erro" class="hidden">
+        <p id="mensagem-erro">Ocorreu um erro.</p></div>
+        <div id="card-apod" class="hidden">
+            <h2 id="titulo-apod"></h2>
+            <p id="data-apod" class="data-label"></p>
+            <div id="midia-apod"></div>
+            <p id="explicacao-apod"></p>
+            <p id="credito-apod" class="credito"></p>
+        </div>
+
+    </main>
+
+    <footer>
+    <p>Dados fornecidos pela <a href="https://api.nasa.gov" target="_blank">NASA Open APIs</a></p>
+    </footer>
+
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

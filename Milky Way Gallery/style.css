@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-card: #3e0a59;
+    --cor-texto: #ffffff;
+    --cor-texto-alt1: #061f4a;
+    --cor-texto-alt2: #dd361c;
+    --fonte: 'Special Gothic Expanded One', sans-serif;
+}
+
+body {
+    background-image: url('img-background.jpg');
+    background-size: 100%;
+    background-color: rgb(24, 23, 48);
+    color: var(--cor-texto);
+    font-family: var(--fonte);
+    line-height: 1.7;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px 20px;
+    font-size: 12px;
+}
+
+header h1 {
+    font-size: 60px;
+    color: #ffffff;
+}
+
+.controle {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin: 24px auto;
+    flex-wrap: wrap;
+}
+
+input[type="date"] {
+    padding: 8px 14px;
+    border: 1px solid var(--cor-texto-alt1);
+    border-radius: 6px;
+    background: #990606;
+    color: #000000;
+    font-size: 1rem;
+}
+
+#btn-buscar {
+    padding: 10px 22px;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 6px;
+    border: 1px solid;    
+}
+
+button:hover {
+    gap: 20px;
+}
+
+#card-apod {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--cor-card);
+    border-radius: 12px;
+    padding: 30px;
+    border: 1px #000000; 
+}
+
+#titulo-apod {
+    font-size: 1.5rem;
+    color: var(--cor-texto-alt2);
+    margin-bottom: 6px;
+}
+
+.data-label {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+#midia-apod img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#midia-apod iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: none;
+}
+
+.credito {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 12px;
+}
+
+.hidden {
+  display: none;
+}
+
+#loading, #erro {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.1rem;
+}
+
+#erro {
+  color: #e06c75;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  color: #555;
+  font-size: 0.85rem;
+}
+
+footer a {
+  color: var(--cor-destaque);
+}
